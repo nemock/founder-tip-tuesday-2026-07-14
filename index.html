@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Founder Tip Tuesday · Week of July 14, 2026 · Base Reality Group</title>
+<meta name="description" content="Founder Tip Tuesday for the week of July 14, 2026. Why your marketing problem usually isn't the deck: Emily Kramer of MKT1 splits every marketing machine into fuel and engine, and hard-tech founders build all fuel and no engine. From Base Reality Group, commercialization advisory for hard-tech founders.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,400;1,9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --forest:#1E3A2F; --forest-deep:#162C24; --parchment:#F0E8D2; --brass:#C9A24A;
+    --ink:#1A1A1A; --parch-dim:rgba(240,232,210,.62);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;overflow:hidden}
+  body{
+    font-family:Inter,system-ui,sans-serif;background:var(--forest-deep);color:var(--parchment);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+
+  /* paper grain */
+  .grain{position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.05;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");}
+
+  /* sidebar */
+  aside.chapters{
+    position:fixed;top:0;left:0;width:280px;height:100%;background:var(--forest-deep);
+    border-right:1px solid rgba(201,162,74,.2);padding:34px 26px;z-index:20;display:flex;flex-direction:column;
+  }
+  .brandlock{font-family:Fraunces,serif;font-weight:700;font-size:1.45rem;letter-spacing:-.03em;line-height:1.15}
+  .brandlock em{color:var(--brass);font-style:italic}
+  .weekof{font-size:.78rem;color:var(--parch-dim);margin-top:6px;letter-spacing:.02em}
+  .chlist{margin-top:38px;list-style:none;display:flex;flex-direction:column;gap:2px}
+  .chlist li{font-size:.86rem;color:var(--parch-dim);padding:9px 12px;border-left:2px solid transparent;
+    cursor:pointer;border-radius:0 4px 4px 0;transition:all .18s;display:flex;gap:10px;align-items:baseline}
+  .chlist li .n{font-variant-numeric:tabular-nums;font-size:.72rem;color:var(--brass);opacity:.7;min-width:16px}
+  .chlist li:hover{color:var(--parchment);background:rgba(201,162,74,.06)}
+  .chlist li.active{color:var(--parchment);border-left-color:var(--brass);background:rgba(201,162,74,.1)}
+  .sidefoot{margin-top:auto;font-size:.72rem;color:var(--parch-dim);line-height:1.6}
+  .sidefoot a{color:var(--brass);text-decoration:none}
+
+  /* stage */
+  main{position:absolute;top:0;left:280px;right:0;bottom:0;display:flex;align-items:center;justify-content:center;padding:64px 80px 96px}
+  section.slide{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:64px 80px 96px;opacity:0;transition:opacity .4s ease}
+  section.slide.show{display:flex;opacity:1}
+  .wrap{max-width:980px;width:100%}
+
+  section.slide.light{background:var(--parchment);color:var(--ink)}
+  section.slide.light .kicker{color:#6b5a22}
+  section.slide.light .footer-tag{color:#5a4e2a}
+
+  .kicker{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--brass);font-weight:600;margin-bottom:24px}
+  h1{font-family:Fraunces,serif;font-weight:700;letter-spacing:-.03em;line-height:1.04;font-size:4.4rem}
+  h1 em{font-style:italic;color:var(--brass)}
+  h2{font-family:Fraunces,serif;font-weight:700;letter-spacing:-.03em;line-height:1.08;font-size:3.1rem}
+  h2 em{font-style:italic;color:var(--brass)}
+  .rule{width:72px;height:3px;background:var(--brass);margin:26px 0;border-radius:2px}
+  .lead{font-size:1.5rem;line-height:1.55;max-width:760px;color:var(--parchment)}
+  section.light .lead{color:#2a2a2a}
+  .sub{font-size:1.12rem;line-height:1.7;color:var(--parch-dim);margin-top:20px;max-width:720px}
+  section.light .sub{color:#4a4233}
+
+  /* quote */
+  blockquote{font-family:Fraunces,serif;font-style:italic;font-weight:400;font-size:2.35rem;line-height:1.32;max-width:860px}
+  .attr{font-size:1rem;color:var(--brass);margin-top:26px;font-style:normal;letter-spacing:.02em}
+
+  /* reframe */
+  .reframe{display:flex;flex-direction:column;gap:22px;margin-top:8px}
+  .reframe .row{font-size:1.7rem;line-height:1.4}
+  .reframe .strike{text-decoration:line-through;text-decoration-color:rgba(201,162,74,.7);color:var(--parch-dim)}
+  .reframe .ask{color:var(--parchment)}
+  section.light .reframe .ask{color:var(--ink)}
+  .reframe .ask b{color:var(--brass);font-weight:700;font-style:italic;font-family:Fraunces,serif}
+
+  /* steps */
+  ol.steps{list-style:none;display:flex;flex-direction:column;gap:18px;margin-top:8px;counter-reset:s}
+  ol.steps li{counter-increment:s;display:flex;gap:20px;align-items:flex-start;font-size:1.3rem;line-height:1.45}
+  ol.steps li::before{content:counter(s);font-family:Fraunces,serif;font-weight:700;color:var(--forest);
+    background:var(--brass);width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:0 0 42px;font-size:1.2rem}
+  ol.steps li .t{font-weight:600}
+  ol.steps li .d{color:var(--parch-dim);font-size:1.05rem;display:block;margin-top:3px;font-weight:400}
+  section.light ol.steps li .d{color:#4a4233}
+
+  /* compare */
+  .cmp{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:10px}
+  .card{border-radius:14px;padding:30px 30px;border:1px solid}
+  .card.bad{background:rgba(160,60,50,.08);border-color:rgba(160,60,50,.35)}
+  .card.good{background:rgba(201,162,74,.1);border-color:rgba(201,162,74,.4)}
+  .card .ct{font-family:Fraunces,serif;font-weight:700;font-size:1.55rem;margin-bottom:14px}
+  .card.bad .ct{color:#d98a7e}
+  .card.good .ct{color:var(--brass)}
+  .card .cd{font-size:1.08rem;line-height:1.55;color:var(--parch-dim)}
+  section.light .card .cd{color:#4a4233}
+
+  /* cta */
+  .cta-url{font-family:Fraunces,serif;font-size:2.2rem;font-weight:700;margin-top:8px}
+  .cta-url a{color:var(--brass);text-decoration:none}
+  .cta-url a:hover{text-decoration:underline}
+  .cta-sub{font-size:1.05rem;color:var(--parch-dim);margin-top:16px}
+
+  /* nav + footer */
+  .counter{position:fixed;top:26px;right:34px;font-size:.82rem;color:var(--parch-dim);
+    font-variant-numeric:tabular-nums;letter-spacing:.06em;z-index:25}
+  section.light ~ .counter{color:#5a4e2a}
+  .deck-nav{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);z-index:25;display:flex;gap:12px;align-items:center}
+  .nav-btn{background:transparent;color:var(--parchment);border:1px solid rgba(201,162,74,.4);
+    border-radius:7px;padding:8px 16px;font-family:Inter,sans-serif;font-size:.86rem;cursor:pointer;transition:all .16s}
+  .nav-btn:hover:not(:disabled){color:var(--brass);border-color:var(--brass)}
+  .nav-btn:disabled{opacity:.3;cursor:default}
+  .nav-hint{font-size:.74rem;color:var(--parch-dim);margin-left:8px}
+  .nav-hint kbd{border:1px solid rgba(240,232,210,.3);border-radius:4px;padding:1px 5px;font-size:.7rem}
+  .footer-tag{position:fixed;bottom:26px;right:34px;z-index:25;font-size:.82rem;color:var(--parch-dim)}
+  .footer-tag a{color:inherit;text-decoration:none;border-bottom:1px dotted rgba(201,162,74,.45)}
+  .footer-tag a:hover{color:var(--brass);border-bottom-color:var(--brass)}
+  .brass{color:var(--brass)}
+
+  @media (max-width:900px){
+    aside.chapters{display:none}
+    main,section.slide{left:0;padding:54px 28px 96px}
+    h1{font-size:2.8rem}h2{font-size:2.1rem}blockquote{font-size:1.7rem}
+    .cmp{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="grain"></div>
+
+<aside class="chapters">
+  <div class="brandlock">Founder Tip <em>Tuesday</em></div>
+  <div class="weekof">Week of July 14, 2026</div>
+  <ul class="chlist" id="chlist"></ul>
+  <div class="sidefoot"><a href="https://baserealitygroup.com" target="_blank" rel="noopener">Base Reality Group</a><br>Commercialization advisory for<br>hard-tech founders.</div>
+</aside>
+
+<main id="stage"></main>
+
+<div class="counter" id="counter">1 / 11</div>
+<nav class="deck-nav" aria-label="Slide navigation">
+  <button id="prevBtn" class="nav-btn" aria-label="Previous slide">&larr; Prev</button>
+  <button id="nextBtn" class="nav-btn" aria-label="Next slide">Next &rarr;</button>
+  <span class="nav-hint"><kbd>&larr;</kbd> <kbd>&rarr;</kbd> to navigate · <kbd>F</kbd> fullscreen</span>
+</nav>
+<div class="footer-tag"><a href="https://baserealitygroup.com" target="_blank" rel="noopener">Base Reality Group</a> <span class="brass">·</span> Founder Tip Tuesday</div>
+
+<script>
+const slides = [
+  { ch:"Open", html:`<div class="wrap">
+    <div class="kicker">Founder Tip Tuesday · July 14, 2026</div>
+    <h1>Your marketing problem isn't <em>the deck</em>.</h1>
+    <div class="rule"></div>
+    <div class="lead">When marketing isn't working, the instinct is to go make one more thing. A cleaner deck. A better demo. The deck was almost never the problem.</div>
+  </div>`},
+
+  { ch:"The pattern", html:`<div class="wrap">
+    <div class="kicker">The pattern</div>
+    <h2>All the assets. No way to <em>reach a buyer</em>.</h2>
+    <div class="rule"></div>
+    <div class="sub">The pattern with hard-tech founders is constant. A beautiful pitch deck. A slick demo. A one-pager, a whitepaper, a spec sheet, all of it polished. And no repeatable way to get any of it in front of an actual buyer.</div>
+  </div>`},
+
+  { ch:"The frame", light:true, html:`<div class="wrap">
+    <div class="kicker">The frame · Emily Kramer, MKT1</div>
+    <h2>Split the machine into <em>two parts</em>.</h2>
+    <div class="rule"></div>
+    <div class="sub">Emily Kramer runs the marketing advisory MKT1. She has the cleanest frame I've found for this. Every marketing machine has two parts, and when it stalls, founders almost always try to fix the wrong one. You don't need better assets. You need an engine.</div>
+  </div>`},
+
+  { ch:"Fuel & engine", html:`<div class="wrap">
+    <div class="kicker">Two parts of one machine</div>
+    <div class="cmp">
+      <div class="card good"><div class="ct">Fuel</div><div class="cd">Everything you say. The deck, the demo, the one-pager, the whitepaper, the explainer video.</div></div>
+      <div class="card good"><div class="ct">Engine</div><div class="cd">The channels and the systems that carry that fuel to the right people, over and over.</div></div>
+    </div>
+    <div class="sub" style="margin-top:26px">You need both, and they have to be built for each other.</div>
+  </div>`},
+
+  { ch:"The diagnostic", html:`<div class="wrap">
+    <div class="kicker">The line worth taping to your wall</div>
+    <blockquote>"When your fuel isn't driving growth, you'll assume you need a better kind of fuel. Maybe. But first make sure you have an engine to distribute it."</blockquote>
+    <div class="attr">Emily Kramer, MKT1</div>
+  </div>`},
+
+  { ch:"The tell", light:true, html:`<div class="wrap">
+    <div class="kicker">Watch for the tell</div>
+    <div class="reframe">
+      <div class="row strike">Distribution isn't working, so make another asset.</div>
+      <div class="row ask">A distribution problem does not get fixed with <b>another asset.</b></div>
+    </div>
+    <div class="sub" style="margin-top:34px">Another deck, another video. The buyer never saw the last three things you made. A fourth won't change that.</div>
+  </div>`},
+
+  { ch:"The move", html:`<div class="wrap">
+    <div class="kicker">The move this week · GACC</div>
+    <ol class="steps">
+      <li><span><span class="t">Pick one asset.</span><span class="d">Your single best one. The demo, the teardown, the founder post that already landed.</span></span></li>
+      <li><span><span class="t">Name the audience and one channel.</span><span class="d">Exactly who, and the one place they actually spend time, and how a piece reaches them there.</span></span></li>
+      <li><span><span class="t">Build one small funnel.</span><span class="d">What they see, what you want them to do next, what happens when they raise a hand. Kramer calls it a GACC brief: goals, audience, channel, creative.</span></span></li>
+    </ol>
+  </div>`},
+
+  { ch:"Pattern of the week", light:true, html:`<div class="wrap">
+    <div class="kicker">Pattern of the week</div>
+    <h2>Distribution is the <em>bottleneck</em>, not craft.</h2>
+    <div class="rule"></div>
+    <div class="sub">Founders crossing from prototype to product drown in fuel and run no engine. The next asset feels like progress because it's the work you know how to do. The buyer still hasn't seen the first one. Build the thing that carries it before you build another thing to carry.</div>
+  </div>`},
+
+  { ch:"Pattern of the week", html:`<div class="wrap">
+    <div class="kicker">Do this this week</div>
+    <h2>Stop polishing the asset. Build the <em>engine</em>.</h2>
+    <div class="rule"></div>
+    <div class="sub">Take your single best asset. Name one audience and one channel. Build one small funnel around it, and run that engine until it's boring. One asset, one channel, one funnel. That's the whole move.</div>
+  </div>`},
+
+  { ch:"The source", light:true, html:`<div class="wrap">
+    <div class="kicker">Where this comes from</div>
+    <h2>Emily Kramer, <em>MKT1</em>.</h2>
+    <div class="rule"></div>
+    <div class="sub">The fuel and engine framework is from Emily Kramer's MKT1 newsletter, "Building an efficient marketing machine: the fuel and the engine," and re-featured in her August 2025 conversation on the Ahrefs Podcast. Read through the lens of a founder trying to sell something hard.</div>
+  </div>`},
+
+  { ch:"Work with us", light:true, html:`<div class="wrap" style="text-align:center">
+    <div class="kicker" style="color:#6b5a22">Building something hard?</div>
+    <h2 style="font-size:2.6rem">If you are crossing from prototype to product, and the market isn't hearing you yet.</h2>
+    <div class="rule" style="margin:26px auto"></div>
+    <div class="cta-url"><a href="https://baserealitygroup.com" target="_blank" rel="noopener">baserealitygroup.com</a></div>
+    <div class="cta-sub" style="color:#5a4e2a">Base Reality Group · Dave Saunders · Hard-tech founder advisory</div>
+  </div>`}
+];
+
+const stage = document.getElementById('stage');
+const chlist = document.getElementById('chlist');
+const counter = document.getElementById('counter');
+const prevBtn = document.getElementById('prevBtn');
+const nextBtn = document.getElementById('nextBtn');
+let current = 0;
+
+// build slide DOM
+slides.forEach((s,i)=>{
+  const el = document.createElement('section');
+  el.className = 'slide' + (s.light ? ' light' : '');
+  el.innerHTML = s.html;
+  el.dataset.idx = i;
+  stage.appendChild(el);
+});
+const slideEls = [...document.querySelectorAll('section.slide')];
+
+// chapters (unique, in order)
+const chapters = [];
+slides.forEach((s,i)=>{ if(!chapters.length || chapters[chapters.length-1].name!==s.ch) chapters.push({name:s.ch, first:i}); });
+chapters.forEach((c,ci)=>{
+  const li = document.createElement('li');
+  li.innerHTML = `<span class="n">${String(ci+1).padStart(2,'0')}</span><span>${c.name}</span>`;
+  li.addEventListener('click',()=>goTo(c.first));
+  chlist.appendChild(li);
+});
+
+function activeChapter(idx){
+  let ci = 0;
+  chapters.forEach((c,j)=>{ if(idx>=c.first) ci=j; });
+  return ci;
+}
+
+function render(){
+  slideEls.forEach((el,i)=>el.classList.toggle('show', i===current));
+  counter.textContent = `${current+1} / ${slides.length}`;
+  const ci = activeChapter(current);
+  [...chlist.children].forEach((li,j)=>li.classList.toggle('active', j===ci));
+  prevBtn.disabled = current === 0;
+  nextBtn.disabled = current === slides.length - 1;
+}
+function goTo(i){ current = Math.max(0, Math.min(slides.length-1, i)); render(); }
+
+prevBtn.addEventListener('click',()=>goTo(current-1));
+nextBtn.addEventListener('click',()=>goTo(current+1));
+document.addEventListener('keydown',(e)=>{
+  if(e.key==='ArrowRight'||e.key===' '){ e.preventDefault(); goTo(current+1); }
+  else if(e.key==='ArrowLeft'){ goTo(current-1); }
+  else if(e.key==='f'||e.key==='F'){ if(!document.fullscreenElement) document.documentElement.requestFullscreen(); else document.exitFullscreen(); }
+});
+render();
+</script>
+</body>
+</html>
